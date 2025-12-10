@@ -1,0 +1,1 @@
+// 7. Ask the user for a year. Print "Leap year" if divisible by 4 but not 100, or divisible by 400. Otherwise "Not leap year".
